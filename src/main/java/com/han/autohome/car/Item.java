@@ -1,4 +1,4 @@
-package com.han.autohome;
+package com.han.autohome.car;
 
 import lombok.Data;
 
@@ -38,6 +38,26 @@ public class Item {
     private String itemName;
 
     /**
+     * 车型id
+     */
+    private String specId;
+
+    /**
+     * 厂商id
+     */
+    private String fctId;
+
+    /**
+     * 年款
+     */
+    private String year;
+
+    /**
+     * 销售状态
+     */
+    private String saleStatus;
+
+    /**
      * 参数
      */
     private Map<String, String> param;
@@ -48,5 +68,14 @@ public class Item {
         this.brandName = brandName;
         this.itemId = itemId;
         this.itemName = itemName;
+    }
+
+    public Item(String firstletter, String brandId, String brandName, String itemId, String itemName, String fctId) {
+        this.firstletter = firstletter;
+        this.brandId = brandId;
+        this.brandName = brandName;
+        this.itemId = itemId;
+        this.itemName = itemName;
+        this.fctId = fctId;
     }
 }
